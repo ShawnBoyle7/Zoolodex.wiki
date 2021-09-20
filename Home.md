@@ -6,10 +6,10 @@ This is a list of the features for Zoolodex.
 ## [Frontend Routes]()
 These are routes that the user can navigate to.
 
-## [API Routes]
+## [API Routes]()
 These are routes that will fetch data from our backend API for our frontend.
 
-## [Database Schema]
+## [Database Schema]()
 This is the schema for the Zoolodex database.
 
 ## [User Stories]()
