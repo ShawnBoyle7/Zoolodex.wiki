@@ -12,7 +12,7 @@ These are routes that will fetch data from our backend API for our frontend.
 ## [Database Schema]()
 This is the schema for the Zoolodex database.
 
-## [User Stories]()
+## [User Stories](https://github.com/ShawnBoyle7/Zoolodex/wiki/User-Stories)
 These are the user stories for how the application should navigate.
 
 ## [State]()
