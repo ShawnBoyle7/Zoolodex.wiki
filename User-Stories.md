@@ -142,6 +142,9 @@
     * A button on my profile page to edit my profile, where I can:
         * Change my profile picture, email, username, first name, last name, or password.
         * Click on my profile photo, email, or username to edit it directly. **STRETCH GOAL**
+        * Edit/Delete my Suggestions
+        * Edit/Delete my Sightings
+
 
 ## Delete Account
 * As an authorized user I want:
