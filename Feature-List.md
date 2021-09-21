@@ -41,7 +41,7 @@
 * Delete your comments
 
 # 8. Profile
-* View, edit, and delete your suggestions
+* View, edit, and delete your suggestions and sightings
 * Set a profile picture
 * Edit user information
 * Delete account
