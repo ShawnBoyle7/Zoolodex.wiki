@@ -24,18 +24,18 @@
 
 ## Animals
 * In the navigation bar I want:
-    * A delayed on-hover dropdown section displaying a list of sorted animals that I can click each of:
+    * A delayed on-hover dropdown section displaying a list of clickable links for every animal that navigate to their page.
         * So that I can visit an informative page with clickable tabs to render each of:
             * Origin stories regarding the history of the animal and how they have evolved over time
             * Current traits of the animal
             * How they affect their ecosystem today
-            * A button to go to their region on the regions page
-    * An immediately clickable button to render a page of all animals with pictures and titles that I can click each of:
+            * A link to go to their region on the regions page
+    * A clickable button to render a page of all animals that are clickable by their title or picture to go to their page.
         * So that I can visit an informative page with clickable tabs to render each of:
             * Origin stories regarding the history of the animal and how they have evolved over time
             * Current traits of the animal
             * How they affect their ecosystem today
-            * A button to go to their region on the regions page
+            * A link to go to their region on the regions page
 
 
 # **Regions**
