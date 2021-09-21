@@ -101,6 +101,8 @@
         * Selecting animal or region
         * Stating the title of the suggestion
         * Stating my reason for the suggestion
+        * Upload a photo relevant to the suggestion
+
 
 ## Read
 * As an authorized user I want:
