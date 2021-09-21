@@ -1,1 +1,1 @@
-![Database Schema](https://i.imgur.com/cN2F9ON.png)
+![Database Schema](https://i.imgur.com/Y7jBZg9.png)
