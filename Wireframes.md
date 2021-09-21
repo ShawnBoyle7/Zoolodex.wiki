@@ -1,6 +1,6 @@
 ![Splash Page](https://i.imgur.com/l3IDvjX.png)
 ![Home](https://i.imgur.com/gLBI3wl.png)
-![Profile](https://i.imgur.com/WQgV8Jf.png)
+![Profile](https://i.imgur.com/msNVMAo.png)
 ![Splash Auth](https://i.imgur.com/rn3N9db.png)
 ![Suggestion](https://i.imgur.com/vIZYTEz.png)
 ![About](https://i.imgur.com/EwRXn7l.png)
