@@ -1,6 +1,6 @@
 # Welcome to the Zoolodex wiki!
 
-## [Feature List]()
+## [Feature List](https://github.com/ShawnBoyle7/Zoolodex/wiki/Feature-List)
 This is a list of the features for Zoolodex.
 
 ## [Frontend Routes]()
