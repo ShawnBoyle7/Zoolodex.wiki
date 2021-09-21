@@ -54,7 +54,7 @@
 
 # **Search**
 
-## Search Dropdown (tags)
+## Search Dropdown
 * In the navigation bar I want:
     * A search field where I can search for animals or regions and filter by:
         * Clicking a button that will render a modal offering selectable filter options as:
