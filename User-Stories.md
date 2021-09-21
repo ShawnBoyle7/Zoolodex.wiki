@@ -1,4 +1,4 @@
-# Users
+# **Users**
 
 ## Sign Up
 * As an unregistered and unauthorized user:
@@ -20,7 +20,7 @@
         * Access content exclusive to authorized users without having to create an account.
 
 
-# Animal Kingdom Education
+# **Animal Kingdom Education**
 
 ## Animals
 * In the navigation bar I want:
@@ -38,7 +38,7 @@
             * A button to go to their region on the regions page
 
 
-# Regions
+# **Regions**
 
 ## Regional Habitats
 * In the navigation bar I want:
@@ -52,7 +52,7 @@
             * Clickable nodes above the map that render a modal with little tidbits of information about the region
 
 
-# Search
+# **Search**
 
 ## Search Dropdown (tags)
 * In the navigation bar I want:
@@ -69,7 +69,7 @@
                 * Click a search icon or press enter to render a full results page which will:
                     * Render links to the matched queries on a results page that I can click to go to that animal or region's page
 
-# Live Sightings
+# **Live Sightings**
 
 ## Create
 * As an authorized user on a region page I want:
@@ -93,7 +93,7 @@
     * The ability to delete my live sighting with:
         * An easy to find button when clicking on the node for my own sighting, or from my profile page.
 
-# User Suggestions
+# **User Suggestions**
 
 ## Create
 * As an authorized user I want:
@@ -115,7 +115,7 @@
 * As an authorized user I want:
     * The ability to delete my suggestion by going to the suggestions page or my profile page and clicking an edit button.
 
-# Comments
+# **Comments**
 
 ## Create
 * As an authorized user I want:
@@ -133,7 +133,7 @@
 * As an authorized user I want:
     * The ability to delete my comment on both animal articles & live sightings.
 
-# Profiles
+# **Profiles**
 
 ## Edit User Details
 * As an authorized user I want:
