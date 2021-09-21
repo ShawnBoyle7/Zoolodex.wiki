@@ -9,7 +9,7 @@ These are routes that the user can navigate to.
 ## [API Routes]()
 These are routes that will fetch data from my backend API for the frontend.
 
-## [Database Schema]()
+## [Database Schema](https://github.com/ShawnBoyle7/Zoolodex/wiki/Database-Schema)
 This is the schema for the Zoolodex database.
 
 ## [User Stories](https://github.com/ShawnBoyle7/Zoolodex/wiki/User-Stories)
