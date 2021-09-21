@@ -15,7 +15,7 @@ This is the schema for the Zoolodex database.
 ## [User Stories](https://github.com/ShawnBoyle7/Zoolodex/wiki/User-Stories)
 These are the user stories for how the application should navigate.
 
-## [State]()
+## [State](https://github.com/ShawnBoyle7/Zoolodex/wiki/State)
 This is a markdown representation of the Zoolodex redux state.
 
 ## [Wireframes](https://github.com/ShawnBoyle7/Zoolodex/wiki/Wireframes)
