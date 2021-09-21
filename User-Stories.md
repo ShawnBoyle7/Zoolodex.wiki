@@ -42,11 +42,11 @@
 
 ## Regional Habitats
 * In the navigation bar I want:
-    * A delayed on-hover dropdown section displaying a list of sorted regions that I can click each of:
+    * A delayed on-hover dropdown section displaying a list of clickable links for every region that navigate to their page.
         * So that I can visit a page for that region where I am presented with:
             * A google maps integration on the left side of that region with nodes for live sightings and a carousel of images of the region on the right side 
             * Clickable nodes above the map that render a modal with little tidbits of information about the region
-    * An immediately clickable button to render a page of all animals with pictures and titles that I can click each of:
+    *  A clickable button to render a page of all regions that are clickable by their title or picture to go to their page.
         * So that I can visit a page for that region where I am presented with:
             * A google maps integration on the left side of that region with nodes for live sightings and a carousel of images of the region on the right side 
             * Clickable nodes above the map that render a modal with little tidbits of information about the region
