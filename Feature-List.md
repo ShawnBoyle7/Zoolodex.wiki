@@ -40,7 +40,7 @@
 * Edit your comments
 * Delete your comments
 
-8. Profile
+# 8. Profile
 * View, edit, and delete your suggestions
 * Set a profile picture
 * Edit user information
