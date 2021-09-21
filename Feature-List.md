@@ -1,0 +1,47 @@
+# 1. Users
+
+* Authentication
+* Demo User
+* Profile Page
+* Profile Picture
+* Edit Information
+* Delete Account
+
+# 2. Animals
+* Pages with titles and images
+* Origin stories and evolution 
+* Traits
+* Effects on ecosystem
+
+# 3. Regions
+* Pages with titles and images
+* Google maps regional integration
+* Informational node modals
+
+# 4. Search
+* Users can search for animals and regions
+* Results can be filtered by class, family, species, climate, legs, vertebrate, flight, water?..
+* Results rendered in a dropdown or results page
+
+# 5. Live Sightings
+* Create live sightings on region google maps with pictures and a description
+* View live sighting nodes on the map based on coordinates in a region 
+* Edit live sightings to change the pictures or description
+* Delete live sightings
+
+# 6. User Suggestions
+* Create suggestions for new website content
+* View suggestions posted by users
+* Update suggestions
+* Delete suggestions
+
+7. Comments
+* Post comments on animal articles and live sightings
+* Edit your comments
+* Delete your comments
+
+8. Profile
+* View, edit, and delete your suggestions
+* Set a profile picture
+* Edit user information
+* Delete account
