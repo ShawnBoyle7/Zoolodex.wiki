@@ -30,7 +30,7 @@
 * Delete live sightings
 
 # 6. User Suggestions
-* Create suggestions for new website content
+* Create suggestions for new website content including the reason for the suggestion and an image
 * View suggestions posted by users
 * Update suggestions
 * Delete suggestions
