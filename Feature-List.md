@@ -35,7 +35,7 @@
 * Update suggestions
 * Delete suggestions
 
-7. Comments
+# 7. Comments
 * Post comments on animal articles and live sightings
 * Edit your comments
 * Delete your comments
