@@ -18,5 +18,5 @@ These are the user stories for how the application should navigate.
 ## [State]()
 This is a markdown representation of the Zoolodex redux state.
 
-## [Wireframes]()
+## [Wireframes](https://github.com/ShawnBoyle7/Zoolodex/wiki/Wireframes)
 These are the images for my wireframes.
