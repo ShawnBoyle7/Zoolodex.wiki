@@ -3,7 +3,7 @@
 ## [Feature List](https://github.com/ShawnBoyle7/Zoolodex/wiki/Feature-List)
 This is a list of the features for Zoolodex.
 
-## [Frontend Routes]()
+## [Frontend Routes](https://github.com/ShawnBoyle7/Zoolodex/wiki/Frontend-Routes)
 These are routes that the user can navigate to.
 
 ## [API Routes]()
