@@ -7,7 +7,7 @@
 ![Animals](https://i.imgur.com/hjGp3Tm.png)
 ![Animal](https://i.imgur.com/R5LRPmc.png)
 ![Regions](https://i.imgur.com/dh8axw6.png)
-![Region](https://i.imgur.com/3Cymgc8.png)
+![Region](https://i.imgur.com/Qw9vR5D.png)
 ![Region Information Modal](https://i.imgur.com/YK2ad7j.png)
 ![Create Live Sighting](https://i.imgur.com/quYYSfi.png)
 ![Live Sighting](https://i.imgur.com/21XvGsR.png)
