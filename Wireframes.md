@@ -6,6 +6,7 @@
 ![About](https://i.imgur.com/ExT5nUN.png)
 ![Animals](https://i.imgur.com/hjGp3Tm.png)
 ![Animal](https://i.imgur.com/R5LRPmc.png)
+![Animal Locations Modal](https://i.imgur.com/ZNkD3Qj.png)
 ![Regions](https://i.imgur.com/dh8axw6.png)
 ![Region](https://i.imgur.com/7Qr82Xt.png)
 ![Region Information Modal](https://i.imgur.com/YK2ad7j.png)
