@@ -20,7 +20,9 @@
 
 # 4. Search
 * Users can search for animals and regions
-* Results can be filtered by class, family, species, climate, legs, vertebrate, flight, water?..
+* Animal results can be filtered by attributes or tags such as class, family, species, subspecies, terrestrial, volant, freshwater, etc.
+* Animal results can also be filtered by region to only get animals within a certain region.
+* Region results can be filtered by climate and continent.
 * Results rendered in a dropdown or results page
 
 # 5. Live Sightings
