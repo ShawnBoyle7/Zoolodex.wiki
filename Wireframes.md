@@ -10,5 +10,5 @@
 ![Region](https://i.imgur.com/3Cymgc8.png)
 ![Region Information Modal](https://i.imgur.com/YK2ad7j.png)
 ![Create Live Sighting](https://i.imgur.com/quYYSfi.png)
-![Live Sighting](https://i.imgur.com/qWHyfUw.png)
+![Live Sighting](https://i.imgur.com/21XvGsR.png)
 ![Live Sighting Images](https://i.imgur.com/Ichbnev.png)
