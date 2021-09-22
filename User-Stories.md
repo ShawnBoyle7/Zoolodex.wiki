@@ -30,14 +30,14 @@
             * Current traits of the animal
             * How they affect their ecosystem today
             * Most recent sighting for the animal
-            * A link to go to their region on the regions page
+            * Links to every region they can be found in
     * A clickable button to render a page of all animals that are clickable by their title or picture to go to their page.
         * So that I can visit an informative page with clickable tabs to render each of:
             * Origin stories regarding the history of the animal and how they have evolved over time
             * Current traits of the animal
             * How they affect their ecosystem today
             * Most recent sighting for the animal
-            * A link to go to their region on the regions page
+            * Links to every region they can be found in
 
 
 # **Regions**
