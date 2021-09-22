@@ -32,12 +32,7 @@
     "animal_tags": {
         "id": {
             "id": 1,
-            "exoskeleton": False,
-            "vertebrate": True,
-            "marine": False,
-            "freshwater": False,
-            "volant": False,
-            "terrestrial": True
+            "name": "terrestrial" 
         }
     }
 
