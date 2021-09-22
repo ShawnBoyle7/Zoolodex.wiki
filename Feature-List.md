@@ -12,6 +12,7 @@
 * Origin stories and evolution 
 * Traits
 * Most recent sighting for the animal
+* Links to every region they can be found in
 * Effects on ecosystem
 
 # 3. Regions
