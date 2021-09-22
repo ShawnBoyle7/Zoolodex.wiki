@@ -57,9 +57,14 @@
 ## Search Dropdown
 * In the navigation bar I want:
     * A search field where I can search for animals or regions and filter by:
-        * Clicking a button that will render a modal offering selectable filter options as:
-            * Class, Species, Climate, (Some word for land or water animal, number of legs, vertebrate or not, flight-viable animal?) where each result will:
-                * Render links to the matched queries underneath the search bar as a dropdown field that I can click to go to to that animal or region's page
+        * Clicking a button that will render a modal offering selectable filter options for animals as:
+            * Class, Family, Species, Subspecies or other attributes, as well as animals from a specific region where each result will:
+                * Render links to the matched queries under the search bar as a dropdown field that I can click to go to to that animal's page
+        * Clicking a button that will render a modal offering selectable filter options for regions as:
+            * Climate or continent where each result will:
+                * Render links to the matched queries under the search bar as a dropdown field that I can click to go to to that regions' page
+
+
 
 ## Search Results
 * In the navigation bar I want:
