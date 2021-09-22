@@ -1,4 +1,4 @@
-```
+```json
 {
     "session": {
         "user": {
