@@ -22,7 +22,7 @@
     "animals": {
         "id": {
             "id": 1,
-            "class": "mammal",
+            "group": "mammal",
             "family" "felidae",
             "species": "cat",
             "sub_species": "ragdoll"
