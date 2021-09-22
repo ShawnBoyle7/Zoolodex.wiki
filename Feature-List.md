@@ -11,6 +11,7 @@
 * Pages with titles and images
 * Origin stories and evolution 
 * Traits
+* Most recent sighting for the animal
 * Effects on ecosystem
 
 # 3. Regions
