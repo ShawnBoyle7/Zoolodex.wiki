@@ -3,7 +3,6 @@
 * Authentication
 * Demo User
 * Profile Page
-* Profile Picture
 * Edit Information
 * Delete Account
 
