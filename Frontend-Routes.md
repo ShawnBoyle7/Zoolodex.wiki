@@ -16,7 +16,7 @@
 
 **GET** '/animals/:animalId'
 
-> Routes user to a page with all the animals
+> Routes user to a specific animal without information about it
 
 # Regions:
 
@@ -26,4 +26,4 @@
 
 **GET** '/regions/:regionId'
 
-> Routes user to a page with all the regions
+> Routes user to a page with a specific region and a map of it
